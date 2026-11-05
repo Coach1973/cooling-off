@@ -1,0 +1,258 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>全方位人才邀約心法 里程碑報告</title>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Noto+Serif+TC:wght@600;900&family=Noto+Sans+TC:wght@400;500;700&display=swap">
+<style>
+/* Layout: 單欄閱讀卷軸，頂部里程碑印記，四段依教練指定順序，原文放可捲動的卷宗框 */
+:root{
+  --bg:#F6F4EE; --paper:#FFFFFF; --ink:#1F2A24; --dim:#4E5A53;
+  --pine:#1E5A44; --pine-soft:#E3EEE8; --gold:#9A6B12; --gold-soft:#F5ECD8;
+  --rule:#D9D4C7; --alert:#9E2F1F; --alert-soft:#F7E4DF;
+  --display:"Noto Serif TC","Songti TC",serif;
+  --body:"Noto Sans TC","PingFang TC","Heiti TC",sans-serif;
+}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]){
+  --bg:#141A17; --paper:#1C2420; --ink:#ECEFEA; --dim:#B7C1BA;
+  --pine:#7FC3A6; --pine-soft:#22362D; --gold:#E2B55C; --gold-soft:#33291A;
+  --rule:#34403A; --alert:#F0947F; --alert-soft:#3A221D; color-scheme:dark}}
+:root[data-theme="dark"]{
+  --bg:#141A17; --paper:#1C2420; --ink:#ECEFEA; --dim:#B7C1BA;
+  --pine:#7FC3A6; --pine-soft:#22362D; --gold:#E2B55C; --gold-soft:#33291A;
+  --rule:#34403A; --alert:#F0947F; --alert-soft:#3A221D; color-scheme:dark}
+body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:20px;line-height:1.85;
+  padding-left:max(16px,env(safe-area-inset-left,0px));padding-right:max(16px,env(safe-area-inset-right,0px));padding-block:40px 80px}
+.wrap{max-width:820px;margin:0 auto;display:flex;flex-direction:column;gap:48px}
+header{border-top:6px solid var(--pine);padding-top:28px;display:flex;flex-direction:column;gap:12px}
+.stamp{display:inline-flex;align-self:flex-start;gap:10px;align-items:center;font-size:20px;font-weight:700;color:var(--gold);
+  background:var(--gold-soft);border:1px solid var(--gold);padding:4px 16px;border-radius:4px;letter-spacing:.05em}
+h1{font-family:var(--display);font-weight:900;font-size:clamp(34px,6vw,52px);line-height:1.25;margin:0;text-wrap:balance}
+.lede{color:var(--dim);margin:0}
+nav{display:flex;flex-wrap:wrap;gap:10px}
+nav a{color:var(--pine);background:var(--pine-soft);text-decoration:none;font-weight:700;padding:6px 16px;border-radius:999px;font-size:20px}
+nav a:focus-visible,a:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+section{display:flex;flex-direction:column;gap:18px}
+h2{font-family:var(--display);font-weight:900;font-size:clamp(28px,4.4vw,38px);margin:0;line-height:1.3;text-wrap:balance;
+  display:flex;gap:14px;align-items:baseline}
+h2 .n{color:var(--gold);font-size:.8em}
+h3{font-size:22px;margin:0;color:var(--pine)}
+p{margin:0}
+.note{color:var(--dim);font-size:20px}
+.verbatim{background:var(--paper);border:1px solid var(--rule);border-left:6px solid var(--gold);border-radius:6px;
+  padding:22px 24px;max-height:72vh;overflow-y:auto;display:flex;flex-direction:column;gap:16px}
+.verbatim p{white-space:pre-wrap;word-break:break-word}
+.points{display:flex;flex-direction:column;gap:14px;padding:0;margin:0;list-style:none}
+.points li{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:16px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.points li b{color:var(--pine)}
+.gems{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,340px),1fr));gap:14px}
+.gem{background:var(--pine-soft);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:6px;min-width:0}
+.gem h3{color:var(--pine)}
+.risk{background:var(--paper);border:1px solid var(--rule);border-radius:6px;padding:18px 20px;display:flex;flex-direction:column;gap:8px}
+.risk.top{border:2px solid var(--alert);background:var(--alert-soft)}
+.tag{align-self:flex-start;font-size:20px;font-weight:700;padding:2px 12px;border-radius:4px;color:var(--alert);border:1px solid var(--alert)}
+.tag.mid{color:var(--gold);border-color:var(--gold)}
+.fix{border-top:1px dashed var(--rule);padding-top:8px}
+.fix b{color:var(--pine)}
+footer{border-top:1px solid var(--rule);padding-top:20px;color:var(--dim);font-size:20px;display:flex;flex-direction:column;gap:6px}
+@media (prefers-reduced-motion:reduce){*{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+
+<div class="wrap">
+<header>
+  <span class="stamp">里程碑紀念｜2026 年 11 月 5 日（台灣時間）</span>
+  <h1>全方位人才邀約心法</h1>
+  <p class="lede">離會冷卻期話術、協會作為人才漏斗、半年後回歸 BNI 正式分會的完整構想。下面依序是教練原話、重點整理、這份計畫難能可貴的地方，以及需要提醒或補強的地方。</p>
+  <nav>
+    <a href="#verbatim">一、原文原話</a>
+    <a href="#points">二、重點整理</a>
+    <a href="#gems">三、難能可貴之處</a>
+    <a href="#risks">四、提醒與補強</a>
+    <a href="#replies">五、教練逐項回覆</a>
+  </nav>
+</header>
+
+<section id="verbatim">
+  <h2><span class="n">一</span>教練原文原話</h2>
+  <p class="note">一字未改，照口述原樣保留（框內可上下捲動）。</p>
+  <div class="verbatim">
+<p>我先講幾個重要的回答與遊戲規則。我現在說話是一連串口語化的表達，不一定有順序或邏輯（當然肯定有我的邏輯），你全部幫我做分析與整理，統整完之後做出我要的東西，就這麼簡單，OK？</p>
+<p>我先說 BNI 的遊戲規則，我非常清楚。規則大多數寫在大台南 AI 小幫手裡面，但那些東西是正式 BNI 會員需要了解的，我只是告訴你有這個東西，你現在不太需要去碰它。那一塊我日後會完善，因為以前串接 AI 時能力有限，所以我設定得比較簡單，就是一字不差照著 SOP 回答。</p>
+<p>時至今日，我們現在要做的是另外一件事，對象是不在 BNI 的人，或是離開 BNI 想要重新回來的人，這裡面會涉及到幾個專業名詞以及規範。</p>
+<p>首先講規範： 台灣 BNI 的國家董事（國董）有跟我們所有的區域經營者（執行董事）開過會，明確溝通過離開 BNI 的夥伴一律要等半年，這半年可以稱之為「冷卻期」。 目的：避免台灣不同區域間挖角，我們不希望破壞和諧與團結，也不希望有夥伴是因為被煽動或被挖走而離開。 規範內容：任何分會的任何會員，只要離開 BNI 就是要冷卻半年。半年之內不可以加入別的 BNI 分會，也不要去參加任何 BNI 的活動（包含當來賓、當代理人、加入任何籌備會，這些都是被禁止的行為）。我們希望他冷靜，這半年不要再跟 BNI 的人接觸。 冷卻期過後：如果會員離開半年都願意遵守規範，半年之後他重新要加入哪個分會，就是他的自由。 當初規定是這樣訂，但我現在要講的是現實考量： 畢竟我們是商務引薦機構，大家要做生意、發展事業，不會因為在不在 BNI，事業就受到影響或制約。舉例來說，我透過 BNI 認識了 100 個商務人脈的老闆，那我離開 BNI 後，可不可以聯絡這 100 個老闆？答案當然是可以。那些老闆不是我們的資產，也不是公司的員工，正常要怎麼往來、怎麼做生意是大家的自由。</p>
+<p>BNI 的遊戲規則只是區分：如果你隸屬一個分會，你就有資格每週跟會員開一次會，去鏈結人脈、經營信任關係與專業交流。你的朋友也是別人的朋友，人脈是共有共享的。他是你的同事，但也許是另一個人的高中同學、隔壁老王的兒子，或是我當兵的同袍，很難說清到底屬於誰的人脈。</p>
+<p>所以這是一個開闊的概念：對於真正要發展商務的人，不會因為離開 BNI 就停止商務行為，一樣要去聯絡、溝通、展示或銷售產品，唯一的差別只是不再具有 BNI 會員資格。</p>
+<p>這種情況在其他社團也很常見。例如我以前是扶輪社的社友，我有這個身分時，對外可以宣稱我是桃園 3501 地區東陽扶輪社的社友；離開之後，我對外就只能說我「曾經」是扶輪社的社友。離開 BNI 也是一樣的概念，只是換個說法，以後跟別人自我介紹時只能說「以前曾經是哪個 BNI 分會的夥伴」。</p>
+<p>但因為 BNI 牽涉商業競爭，為了避免惡性競爭，才會設立半年的冷卻期。離會之後他成了前會員、離會會員，可以說自己曾是哪個分會的成員，但半年內不能去加入任何籌備會，避免落人口實（例如一離會就立刻去加入別的籌備會，或跑去籌組新分會）。</p>
+<p>所以我們要來教育會員： • 如果離會已經超過半年：那就是自由之身，我們不用管。 • 如果在半年之內：只要有人要跟他約 BNI、跟他聊 BNI，我們要怎麼應對？</p>
+<p>接下來你要設計的，就是我們要怎麼教大家一套話術、怎麼來說這些 SOP，這樣理解了嗎？我就接著繼續說。我先說常用的場景：</p>
+<p>第一種情況，離開 BNI 的人會收到非常多邀請，例如「我想邀請你來 BNI 當來賓」。這時標準的官方回答跟說法就是：「不好意思，我是某某分會的前會員，離會還不滿半年。依照 BNI 的規範，這半年當中我不能去任何一個分會當來賓。」我需要你把這個寫進回答的 SOP 話術裡：只要離會未滿半年，無論口頭說明或用 LINE 回覆文字，一律表示依據台灣 BNI 規範，離會有半年的冷卻期，因此半年之內不得參與任何 BNI 活動，包含當來賓、當代理人，更不用說加入新分會，這些全都是禁止的。</p>
+<p>第二種情況，商務本身是自由的。我可以不去 BNI 當來賓或代理人，但任何非 BNI 的場合誰也無權干涉。例如透過扶輪社、獅子會，或各類協會（像是中華新媒體影音發展協會、網紅協會、時尚設計相關協會、中華身心平衡推廣協會等）見面，在外部聚會、課程或講座遇到，完全合情合理。離會會員可以約其他人參加講座，在籍的 BNI 會員也可以邀請離會會員參加非 BNI 的活動。</p>
+<p>所以我們這套話術的應用層面，是要教會會員如何在離會半年的冷卻期內，既能持續保持商務活動、人脈串聯與信任感，同時又完全不違反 BNI 的冷卻期規定。這需要你的智慧，也是我希望你幫我規劃進互動式網頁與教材的核心思考。</p>
+<p>接下來是我整理好的幾套應對話術：</p>
+<p>第一條鐵律： 只要離會未滿半年，任何時刻都要明確回覆：「根據台灣 BNI 的規範，離會半年內不參加任何 BNI 活動，包含籌備會、當來賓或當代理人。」這是鐵律，一律這樣回答。 面對質疑時的說法： 如果對方說「根本沒幾個人在遵守，其他區域也都在邀請未滿半年的人」，我們的回答很簡單：「別人區域怎麼做我管不著。我希望未來如果有機會再加入 BNI，是光明正大、不落人口實的，不會讓人覺得我們偷跑或投機取巧。我們一切按照政策與規範來，光明正大重新回到 BNI 的行列。」 私下組團隊的溝通原則： 如果對方說「沒關係，先私下保持聯絡，這半年我們私底下來組團隊、找人才、籌備分會，等半年冷卻期解除、解開封印，你再正式成為籌備會或例會會員」，這樣的邏輯成不成立？成立。 原則是我半年內絕對不參加任何 BNI 活動（包含籌備會、正式例會、代理人都不去）。但私底下聊怎麼組團隊、做生意，這屬於一般的商業行為，完全沒有問題，兩個人本來就可能有合作。關鍵在於：必須拿掉「BNI」這三個敏感字眼。你可以跟朋友聊組團隊、找人、商業合作，但過程中不要提及 BNI，不要涉及任何 BNI 的名詞，免得讓人誤會你剛離會就立刻另起爐灶、籌備新分會，或私下運作加入現有分會。我們希望透過這套教材與規範，讓團隊夥伴能光明正大、遵守規範且不落人口實地做事。</p>
+<p>這種現象在台灣非常普遍。全台灣有 200 多個分會、9,000 多名 BNI 會員，每個月都有人加入與離開。離會的人往往有非常多會員在接觸，甚至其他分會遞出橄欖枝，歡迎半年後來加入，這在商業上完全合理。就像你在蘋果公司上班，離職時雖然受限於競業禁止條款，半年內不能加入競爭對手，但對方歡迎你半年後過去，道理是一樣的。</p>
+<p>我們要用這樣的高度與商業邏輯來規劃這份 SOP 講稿，無論是拿來回覆朋友，或是建置在系統之內都適用，這樣了解嗎？接著說，我們的解決方案是什麼？</p>
+<p>我們核心領導人討論出來的方案很簡單：我們會成立一個協會。這個協會叫什麼名字都可以，例如新媒體影音發展協會、身心平衡推廣協會，或是國際商務交流協會，都完全沒問題。</p>
+<p>正面的做法是邀請這些人加入協會。加入協會就不受 BNI 的規範限制，因為它本來就不是 BNI 的組織。協會本來就可以有正常的聯誼活動、拓展人脈與商務交流，完全合規合理，就跟我辦一場講座是一樣的道理。</p>
+<p>進來之後，雖然名義上是某某協會，但內部的運作框架完全可以照樣組分會、運作產業服務鏈，以及組建協力團隊（Power Team，簡稱 PT 團隊），完全不受影響。</p>
+<p>從我的經驗來說，組建自己的團隊大約需要半年時間。換句話說，如果我離開了某個 BNI 分會打算重新開始，這半年的時間正好讓我重新找到對的人、理念相同且能合作的夥伴。大家透過協會的模式，定時定點或不定時不定點聚會，完全沒有問題。</p>
+<p>等半年過去，假設協會陸續進來了 30、50、100、200、300 甚至 500 個人，這時協會就像一個龐大的人才漏斗，所有想組建團隊的人都可以加入。接著我們在協會內部進行分類與分組，因為張三有張三要找的人，李四有李四要找的人，每個人進來都會以自己為核心去尋找想組隊的對象。</p>
+<p>當然，被邀請進來的人有些並不是自己想組團隊，而是明確收到邀請：「我想邀請你加入這個協會，跟我一起組團隊。」所以協會裡會有幾個領頭羊（創始人）。例如像我們這種資深的 BNI 董事顧問、大使，或是曾有幾年經驗的資深會員，他們目標很明確，就是要在 BNI 重新組建團隊，所以在協會裡會有清晰的定位。</p>
+<p>為了做好區隔，我們可以用代號或數字來區分。在我們的系統中有第一分會、第二分會、第三分會等，這套系統是我專門為 BNI 以外的團隊建置的。大家在協會中以數字代號運作，並開始跑 BNI 組建團隊的 SOP，例如不定時不定點開一對一咖啡會議。溝通時就用標準邀請話術：「我目前在組一個團隊，覺得彼此很有合作空間，想邀請你一起來。」</p>
+<p>組建團隊大約需要半年，這段時間剛好與離會的冷卻期重疊。半年之後，團隊就可以從協會獨立出來，成立一個正式運作的商務分會，並掛回 BNI 系統之下。</p>
+<p>到那時候，他就能名正言順地宣稱自己屬於大台南南區的某某分會（例如真功夫分會、真享受分會或真 AI 分會）。因為他已經脫離原分會滿半年、度過了冷卻期，自然能合法合規地掛在 BNI 正式規範的籌備會或正式分會之下。</p>
+<p>在這個過程中，如果我們招募的新人不是前 BNI 會員，他本來就沒有半年的冷卻期限制，可以合法填寫入會申請書成為籌備會會員，對外也能宣稱自己是大台南區某某籌備會的會員。因為他沒有 BNI 經驗，或是離會早已超過半年，本來就能正當宣稱自己即將加入哪個籌備會或正式例會。我們現在所規範的，全都是針對離會未滿半年的人。</p>
+<p>實際運作的流程是這樣的：</p>
+<p>一位有經驗、曾擔任幹部的 BNI 會員離會後，若想籌組自己的分會，就先加入我們的某某協會。 他在協會中隸屬第一、第二或第三等代號分會，並開始尋找隊員。 他找來的隊員如果沒有 BNI 經驗，或是離會已超過半年，就可以直接掛為 BNI 籌備會會員。 但這位離會未滿半年的創始人，個人名字絕對不能掛進任何與 BNI 相關的正式組織中，必須嚴格符合「半年內不接觸 BNI 活動」的規範。 這樣運作既光明正大、不落人口實，又完全不影響商務拓展。</p>
+<p>另外要防範一個容易落人口實的狀況： 如果外界詢問那些完全沒加入過的新人（小白），或是離會超過半年的會員：「你現在是哪個分會的？」對方當然會回答出籌備會名稱，例如「真功夫分會」。但如果對方接著追問：「那是誰約你去的？」如果新人脫口說出某位剛離會、未滿半年的會員（例如「是陳小明找我去的」），別人就會質疑：「陳小明才離會未滿半年，怎麼能找你籌備新分會？」這就落人口實了。</p>
+<p>所以我們必須建立標準話術規範： 只要是沒有 BNI 經驗的新人，或是離會已超過半年的會員，若被問到「是誰邀請你加入籌備會的？」，標準 SOP 一律回答該分會的董事顧問（例如陳佩君董事顧問或陳宜璟董事顧問）。</p>
+<p>這樣回答完全合情合理。但前提是，只有離會超過半年的人或是完全的新人才能這樣回答。這樣了解了嗎？接下來我們會開始有一些邀約和來賓的話術。這一塊是我的專長，所以我會提供一些教材給你，讓你知道我們是怎麼邀約的。</p>
+<p>我們是有步驟、有程序的：邀約有 1234，回訪也有步驟 1234，這些都有 SOP，是有系統、有章程的。我們這一套計劃最重要的，就是你必須在規範的場合說規範的話、做規範的事。整個商務邏輯是融洽的，是一個完整的閉環，沒有矛盾，只是我們必須遵守相關法令法規。</p>
+<p>再講一個規範，在協會運作的過程當中： • 平時不定時、不定點在線上進行咖啡會議，或是實體見面，都沒有問題。 • 正式例會則會固定在每週某個早晨在線上開會。</p>
+<p>這也是要先講清楚的遊戲規則：之後我們協會獨立出去的每一個 BNI 正式分會都會是線上分會，開會時間會固定在週二、週三、週四或週五的其中一個早上，這點也寫在我們的規範當中。</p>
+<p>接下來我需要做的事情，就是把我剛才講的如何邀約來賓、如何跟進、如何回訪，以及有哪些話術，整理成一份計劃書寫出來；你再整合起來，用在這一份互動式網頁當中。這就是你全部的任務了。</p>
+<p>這份維護的網頁當中有標準的回應邏輯，這是關於籌備會半年能缺席，必須要有一個明確的規範，會有夥伴要照著這一份規範去回答問題。</p>
+<p>第二，它裡面有幾個頁面是要獨立出來，但在同一個頁面當中獨立出來： • 邀約技巧：我們有互動式網頁 • 來賓回訪：有互動式網頁 • 你的假設前提對了嗎？：我們有互動式網頁</p>
+<p>我都會丟相關的網頁跟商業計劃書給你，你就把它統整在一起。 記得在網頁底下做友善連結。</p>
+<p>這個網頁是用 TAVAAI 製作的，裡面都有資料來源，皆為大樹教練的培訓內容。另外也可以放上影片連結，我之後會把影片連結傳給你。 https://event.bymyway.com/curated/time-secret/ https://event.bymyway.com/curated/bni-gusest/</p>
+<p>https://www.ganjingworld.com/s/BjEWYEpy70 https://www.ganjingworld.com/s/7Dyn180nVz https://www.ganjingworld.com/s/xNJzAvoW6K https://youtu.be/Z2yMsDBtDL0 https://player.soundon.fm/p/619e1f9f-5a32-4fab-bd91-65c980b7ae18 聽完你的商務能力就會增加的神奇 Podcast https://youtu.be/QR9sq-5HqE0</p>
+<p>邀請來賓心法</p>
+<p>https://youtu.be/-PdLpwXlLgs</p>
+<p>用系統約來賓</p>
+<p>https://coach1973.github.io/ai-go/biz-web-inject.html 製作這個網頁，因為我們有一套 LK888 生成圖片的系統。</p>
+<p>你就是照著這個模式，把圖片生出來之後，另外有專門一個網頁會列出需要生成多少張 AI 圖片，20 張、30 張都沒問題。反正會有專門的 AI 把圖生出來，之後再讓你裝回去，OK？</p>
+<p>📎 全方位人才邀約心法商業計劃書暨互動式網頁系統規劃報告.docx</p>
+  </div>
+</section>
+
+<section id="points">
+  <h2><span class="n">二</span>重點整理</h2>
+  <ul class="points">
+    <li><b>服務對象</b><span>不在 BNI 的人，以及離開 BNI、想重新回來的人。正式會員的規則仍由大台南 AI 小幫手照 SOP 回答，這次不碰。</span></li>
+    <li><b>冷卻期規範（國董與各區執行董事的共識）</b><span>離會一律冷卻半年：不加入任何分會、不當來賓、不當代理人、不加入籌備會。目的是避免跨區挖角、維持和諧。滿半年後去哪個分會是他的自由。</span></li>
+    <li><b>商務本來就自由</b><span>人脈不是任何人的資產。離會只是少了會員資格，可以照常聯絡、做生意；非 BNI 場合（扶輪社、獅子會、各協會、講座）誰也不能干涉。對外只能說「曾經是某分會的夥伴」，就像扶輪社的「前社友」。</span></li>
+    <li><b>三套應對話術</b><span>①鐵律：未滿半年，一律回「依台灣 BNI 規範，離會半年內不參加任何 BNI 活動」。②被說「別人都沒遵守」：「別區怎麼做我管不著，我要光明正大回來、不落人口實。」③私下組團隊：可以，屬一般商業行為，但談話中拿掉「BNI」三個字。</span></li>
+    <li><b>解決方案：成立協會當人才漏斗</b><span>邀離會者加入協會（不屬 BNI，不受冷卻期限制）。內部用數字代號分會（第一、第二、第三分會）照 BNI 方式運作：產業服務鏈、PT 協力團隊、一對一咖啡會議。組隊約半年，剛好與冷卻期重疊；半年後獨立成正式分會，掛回 BNI。</span></li>
+    <li><b>身份分流</b><span>新人與離會滿半年者：可直接填入會申請，掛名籌備會。離會未滿半年的創始人：名字絕不進任何 BNI 正式組織，只在協會裡運作。</span></li>
+    <li><b>「誰邀請你的？」標準答案</b><span>新人或離會滿半年者被問起，一律回答該分會的董事顧問（例如陳佩君、陳宜璟董事顧問），避免說出未滿半年的離會者名字而落人口實。</span></li>
+    <li><b>運作規則</b><span>咖啡會議不定時不定點（線上或實體）；正式例會每週固定一個早上線上開。日後獨立出去的分會都是線上分會，固定週二到週五其中一個早上。</span></li>
+    <li><b>互動網頁的結構</b><span>主體是「冷卻期標準回應邏輯」，同頁獨立三區：邀約技巧、來賓回訪、你的假設前提對了嗎；頁尾放友善連結與影片、Podcast。網頁由 TAVA AI 製作，配圖走「出圖指令表」：TAVA 寫出圖清單，LK888 出圖後回填。</span></li>
+  </ul>
+</section>
+
+<section id="gems">
+  <h2><span class="n">三</span>這份計畫難能可貴的地方</h2>
+  <div class="gems">
+    <div class="gem"><h3>把「守規」和「做生意」切開</h3><p>多數人以為離會就得斷聯，或乾脆偷跑。這份計畫明確劃出界線：BNI 的活動不碰，商務照做。離會者不必在「守規」與「生存」之間二選一。</p></div>
+    <div class="gem"><h3>等待期變成準備期</h3><p>冷卻期半年，組一個團隊也要半年，兩個時間剛好對齊。原本空等的半年，變成找對的人、建立信任的半年。</p></div>
+    <div class="gem"><h3>協會是可以放大的人才漏斗</h3><p>從 30 人到 500 人，每個人以自己為核心找隊友，再依代號分組。這是能複製、能放大的結構，不靠單一個人的人脈。</p></div>
+    <div class="gem"><h3>價值觀從頭到尾一致</h3><p>「光明正大、不落人口實」貫穿每一條話術。被說「別人都沒遵守」時，回答站在長期信譽的高度，正好呼應「對的事就是長期有好處的事」。</p></div>
+    <div class="gem"><h3>比喻好教、好記</h3><p>扶輪社的「前社友」、蘋果公司的競業條款，一般會員一聽就懂，教材不用講大道理。</p></div>
+    <div class="gem"><h3>事先想到會被追問的破綻</h3><p>「是誰約你去的？」這種事後才會被抓的細節，計畫裡已經先想好怎麼應對。這是實戰經驗才想得到的。</p></div>
+    <div class="gem"><h3>接得上既有系統</h3><p>邀約 1234、回訪 1234、代號分會系統、影片與 Podcast 教材都已經存在，這份計畫是把它們串成一條完整的路，而不是從零開始。</p></div>
+  </div>
+</section>
+
+<section id="risks">
+  <h2><span class="n">四</span>需要提醒或補強的地方</h2>
+  <p class="note">依重要程度排序。前兩項最關鍵，會影響「光明正大」能不能站得住。</p>
+
+  <div class="risk top">
+    <span class="tag">最關鍵</span>
+    <h3>協會模式可能被認為「形式合規、實質規避」</h3>
+    <p>教練原話提到規範的精神是「這半年不要再跟 BNI 的人接觸」。但協會裡，在籍的董事顧問會和離會未滿半年的人一起，用 BNI 的框架（產業服務鏈、PT 團隊、代號分會）籌備未來的 BNI 分會。外人或其他區域可能會說這是「換了名字的籌備會」，正好落人口實。</p>
+    <p class="fix"><b>建議：</b>這個協會模式事先跟國家董事報告，最好拿到書面或會議紀錄的認可。有了這張背書，「光明正大」才完全站得住，別區也無從挑剔。</p>
+  </div>
+
+  <div class="risk top">
+    <span class="tag">最關鍵</span>
+    <h3>「誰邀請你」一律答董事顧問，要確保是真話</h3>
+    <p>如果實際上是陳小明邀約的，卻要新人回答「是董事顧問邀請的」，等於請新人說不完全真實的話。這跟三大信念第一條「真誠：說真話，辦真事」有衝突，而且被追問細節時容易說不下去。</p>
+    <p class="fix"><b>建議：</b>把流程改成「董事顧問真的是正式邀請人」：新人的入會面談、正式邀請都由董事顧問本人來做。這樣答案就是事實，不用演。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">重要</span>
+    <h3>「拿掉 BNI 三個字」可能被看成刻意隱瞞</h3>
+    <p>避開敏感字眼的方向是對的。但萬一私下對話被截圖流出，「刻意不提」比「坦白說明」更難解釋。</p>
+    <p class="fix"><b>建議：</b>話術改成坦白版：「我半年內不參與任何 BNI 的事，現在我們談的是協會的合作。」講清楚界線，比避開字眼更安全。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">重要</span>
+    <h3>互動網頁的公開範圍要分層</h3>
+    <p>「協會作為過渡，半年後掛回 BNI」是內部策略。如果整套放在公開網頁上，任何人都看得到，反而直接給人口實。</p>
+    <p class="fix"><b>建議：</b>分兩層：對外的話術頁（冷卻期鐵律、商務自由）可以公開；協會內部運作與身份分流只給協會成員看，或不上網。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">重要</span>
+    <h3>冷卻期從哪一天開始算，要寫清楚</h3>
+    <p>是提出離會那天、會籍到期日，還是最後一次出席？差幾週就會影響某人「能不能答」。</p>
+    <p class="fix"><b>建議：</b>規範寫明起算日。互動網頁可以加一個小工具：輸入離會日，自動算出「哪一天起可以回到 BNI」。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">需要先定規則</span>
+    <h3>協會裡同業太多時怎麼分</h3>
+    <p>BNI 一個分會一個專業只有一席。協會漏斗進來 300 人，可能有五個保險、四個室內設計，誰去哪個代號分會？</p>
+    <p class="fix"><b>建議：</b>事先定好分配規則（例如先到先得、依創始人邀約、或依產業服務鏈需要），免得半年後內部搶位。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">需要先定規則</span>
+    <h3>在籍會員在協會裡的角色界線</h3>
+    <p>在籍的 BNI 會員到協會幫別人籌組未來分會，原分會會不會覺得是在挖自己的人？</p>
+    <p class="fix"><b>建議：</b>規範寫明在籍會員在協會能做什麼、不能做什麼（例如不邀請自己分會的在籍夥伴轉會）。</p>
+  </div>
+
+  <div class="risk">
+    <span class="tag mid">實務</span>
+    <h3>協會用現有的，還是新立案</h3>
+    <p>新立案的社團要走人民團體的申請程序（發起人、章程、主管機關核准），需要時間。實際門檻與流程要另外查證。</p>
+    <p class="fix"><b>建議：</b>先用已經存在的協會（例如中華新媒體影音發展協會）承接，不用等立案。</p>
+  </div>
+</section>
+
+
+<section id="replies">
+  <h2><span class="n">五</span>教練逐項回覆</h2>
+  <p class="note">教練看完第四節的提醒後，逐項回覆如下（原話整理，教學相長）。每項下方是軍師的更新。</p>
+  <div class="risk"><h3>1. 協會運作要不要向國家董事報告？</h3>
+    <p>BNI 的事只歸 BNI 管。台灣有成千上萬個協會，協會怎麼運作跟 BNI 無關，不需要向國家董事報告。每位會員至少參加兩三個協會，若都要報告就沒完沒了。這部分不用擔心。</p>
+    <p class="fix"><b>軍師更新：</b>接受。原本建議「事先拿到國董認可」撤回，協會是獨立組織，這個邏輯成立。</p></div>
+  <div class="risk"><h3>2. 被問「是誰邀請你」</h3>
+    <p>如果真的是離會會員邀請，可以直接說：「是某位會員邀請我的，但因為他是離會會員，所以他推薦我去認識這位董事顧問。」離會會員依然可以推薦朋友去認識 BNI 的董事顧問。這個提醒很好，會寫進標準話術。</p>
+    <p class="fix"><b>軍師更新：</b>這個說法是真話，也守住了規範，比「一律回答董事顧問」更好。建議標準話術就用這一句。</p></div>
+  <div class="risk"><h3>3. 能不能提 BNI 與冷卻期規範</h3>
+    <p>「BNI」三個字可以提。提它是為了符合 BNI 的規範：依冷卻期規定，離會後半年內不參加 BNI 活動。</p>
+    <p class="fix"><b>軍師更新：</b>接受。第二節「私下組團隊要拿掉 BNI 三個字」的整理，以這項回覆為準：可以提，重點是講清楚自己遵守冷卻期。</p></div>
+  <div class="risk"><h3>4. 互動網頁的公開範圍</h3>
+    <p>「協會作為過渡」這一點不會寫在網頁上。</p>
+    <p class="fix"><b>軍師更新：</b>了解。互動網頁不放；這份里程碑報告是紀念留存用，內容已依教練指示公開。</p></div>
+  <div class="risk"><h3>5. 冷卻期從哪一天起算</h3>
+    <p>每位會員自己都清楚離開 BNI 的時間；就算記不清，用 Email 查詢也能查到他離開分會的具體日期。</p>
+    <p class="fix"><b>軍師更新：</b>接受，以 Email 查到的離會日為準。</p></div>
+  <div class="risk"><h3>6. 協會裡同業太多</h3>
+    <p>不用擔心，BNI 本身有成熟的系統在運作。</p>
+    <p class="fix"><b>軍師更新：</b>接受。</p></div>
+  <div class="risk"><h3>7. 在籍會員的角色界線</h3>
+    <p>BNI 有規範，在籍會員的協助本身就是 DNA 的工作。絕不挖角，也不影響原本分會的運作。</p>
+    <p class="fix"><b>軍師更新：</b>接受。</p></div>
+  <div class="risk"><h3>8. 協會的分會用哪一個</h3>
+    <p>自己成立的分會最可靠，目前這個分會已經在籌備成立中。若要借用已成立的分會，也可以。</p>
+    <p class="fix"><b>軍師更新：</b>接受。</p></div>
+</section>
+
+<footer>
+  <span>整理：軍師（Claude）｜根據教練 2026 年 11 月 5 日口述原文整理。</span>
+  <span>附件「全方位人才邀約心法商業計劃書暨互動式網頁系統規劃報告.docx」在 Mac 上找不到，這份報告沒有讀到它的內容。</span>
+</footer>
+</div>
+
+</body>
+</html>
